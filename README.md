@@ -64,13 +64,15 @@ The app shows the predicted sentiment, the confidence, and the probability of ea
 
 ## Results
 
- (the numbers are in the comparison table at the end).
+Evaluated on the 20% stratified validation split (weighted averages).
 
 | Model | Accuracy | Precision | Recall | F1-score |
 |---|---|---|---|---|
-| Simple RNN | | | | |
-| BiLSTM | | | | |
-| DistilBERT | | | | |
+| Simple RNN | 0.7591 | 0.7583 | 0.7591 | 0.7576 |
+| BiLSTM | 0.8440 | 0.8439 | 0.8440 | 0.8435 |
+| DistilBERT | 0.9105 | 0.9114 | 0.9105 | 0.9097 |
+
+DistilBERT performed best, followed by BiLSTM, and the Simple RNN was the weakest.
 
 ## Screenshot
 
