@@ -1,0 +1,11 @@
+desktop.ini
+~$*
+~WRL*.tmp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+saved_models/bert_sentiment_model/model.safetensors
+Corona_NLP_train.csv
+Corona_NLP_test.csv
+NLP Assignment.pdf

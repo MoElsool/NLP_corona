@@ -1,0 +1,77 @@
+# COVID-19 Tweets Sentiment Analysis
+
+Sentiment analysis (Negative / Neutral / Positive) on COVID-19 tweets using three models:
+
+- Simple RNN (baseline)
+- BiLSTM
+- DistilBERT (fine-tuned with Hugging Face)
+
+The trained models are deployed in a small Streamlit app.
+
+## Dataset
+
+COVID-19 NLP Text Classification (`Corona_NLP_train.csv`, `Corona_NLP_test.csv`).
+Load it with `encoding="ISO-8859-1"`. The 5 original classes are merged into 3
+(Extremely Negative + Negative -> Negative, Extremely Positive + Positive -> Positive).
+
+## Project structure
+
+```
+.
+├── sentiment_analysis.ipynb   # data exploration, preprocessing, training, evaluation, saving
+├── app.py                     # Streamlit app
+├── requirements.txt
+├── README.md
+├── Corona_NLP_train.csv       # put the dataset files here
+├── Corona_NLP_test.csv
+└── saved_models/              # created by the notebook
+    ├── rnn_model.keras
+    ├── lstm_model.keras
+    ├── keras_tokenizer.pkl
+    ├── label_encoder.pkl
+    ├── sequence_config.json
+    └── bert_sentiment_model/
+```
+
+## How to run
+
+1. Install the packages:
+
+   ```
+   pip install -r requirements.txt
+   ```
+
+2. Open `sentiment_analysis.ipynb` and run all cells. A GPU is recommended
+   (Google Colab / Kaggle) because DistilBERT is slow on CPU.
+   At the end, the notebook creates the `saved_models/` folder.
+
+3. Put `saved_models/` in the same folder as `app.py` and run:
+
+   ```
+   streamlit run app.py
+   ```
+
+## How the app works
+
+| Model | Pipeline |
+|---|---|
+| LSTM / RNN | text -> cleaning -> Keras tokenizer -> padding -> model |
+| DistilBERT | text -> light cleaning -> DistilBERT tokenizer -> model |
+
+TF-IDF is not used for RNN, LSTM or BERT.
+
+The app shows the predicted sentiment, the confidence, and the probability of each class.
+
+## Results
+
+Fill this in after running the notebook (the numbers are in the comparison table at the end).
+
+| Model | Accuracy | Precision | Recall | F1-score |
+|---|---|---|---|---|
+| Simple RNN | | | | |
+| BiLSTM | | | | |
+| DistilBERT | | | | |
+
+## Screenshot
+
+Add a screenshot of the running app 
