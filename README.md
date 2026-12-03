@@ -64,7 +64,7 @@ The app shows the predicted sentiment, the confidence, and the probability of ea
 
 ## Results
 
-Fill this in after running the notebook (the numbers are in the comparison table at the end).
+ (the numbers are in the comparison table at the end).
 
 | Model | Accuracy | Precision | Recall | F1-score |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ Fill this in after running the notebook (the numbers are in the comparison table
 
 ## Screenshot
 
-Add a screenshot of the running app 
+https://github.com/MoElsool/NLP_corona/blob/main/screenshot/Screenshot%202026-12-03%20234758.png
